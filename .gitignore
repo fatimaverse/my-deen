@@ -60,3 +60,8 @@ service-account.json
 
 # Local editor settings
 .vscode/
+# Android release signing credentials
+**/key.properties
+*.jks
+*.keystore
+*.p12
