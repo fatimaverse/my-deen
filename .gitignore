@@ -65,3 +65,5 @@ service-account.json
 *.jks
 *.keystore
 *.p12
+# Generated Android build files
+/android/build/
