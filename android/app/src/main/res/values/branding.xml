@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Deen</string>
+    <color name="my_deen_icon_background">#2D252C</color>
+    <color name="my_deen_splash_background">#F4F1EC</color>
+    <color name="my_deen_splash_mark">#795F48</color>
+    <color name="my_deen_splash_star">#78617A</color>
+</resources>
